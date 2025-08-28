@@ -1,36 +1,181 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SupplementStore - Dual-Interface Web Application
 
-## Getting Started
+A modern, responsive web application for a supplement store featuring both a customer-facing storefront and an administrative provider portal. Built with Next.js, TypeScript, TailwindCSS, and shadcn/ui components.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Storefront Section
+- **Homepage**: Hero section, best-selling products carousel, FAQ section with expandable questions
+- **Products Page**: Grid layout with advanced filtering, searching, and sorting capabilities
+- **Product Details**: Dynamic routing with comprehensive product information
+- **Shopping Cart**: Add/remove products, cart summary, clear cart functionality
+- **Checkout**: Complete shipping form with order summary
+
+### Provider Portal Section
+- **Orders Dashboard**: Paginated table with search and filtering capabilities
+- **Order Details**: Comprehensive order information with status management
+- **Real-time Updates**: Order status changes and customer information display
+
+## 🛠️ Technical Stack
+
+- **Framework**: Next.js 15 + TypeScript
+- **UI Components**: shadcn/ui
+- **Styling**: TailwindCSS
+- **State Management**: React Context API
+- **Data Persistence**: localStorage (for demo purposes)
+- **Icons**: Lucide React
+- **Responsive Design**: Mobile-first approach
+
+## 📋 Prerequisites
+
+- Node.js 18+ 
+- npm or yarn package manager
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd SupplementStore
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+4. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🏗️ Project Structure
+
+```
+my-app/
+├── app/                          # Next.js app directory
+│   ├── cart/                    # Shopping cart page
+│   ├── checkout/                # Checkout page
+│   ├── products/                # Products listing and details
+│   │   └── [id]/               # Dynamic product pages
+│   ├── provider/                # Provider portal
+│   │   └── orders/             # Order management
+│   │       └── [id]/           # Dynamic order detail pages
+│   ├── globals.css             # Global styles
+│   ├── layout.tsx              # Root layout with header/footer
+│   └── page.tsx                # Homepage
+├── components/                  # Reusable components
+│   ├── ui/                     # shadcn/ui components
+│   ├── Header.tsx              # Navigation header
+│   └── Footer.tsx              # Site footer
+├── lib/                        # Utility functions and data
+│   ├── types.ts                # TypeScript interfaces
+│   ├── data.ts                 # Dummy data and sample content
+│   └── cart-context.tsx        # Shopping cart context
+└── package.json                # Dependencies and scripts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎯 Key Features Implementation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 1. Advanced Product Filtering & Search
+- Category-based filtering
+- Price range selection
+- Best sellers toggle
+- Real-time search by product name/description
+- Multiple sorting options (price, name, best seller status)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 2. Shopping Cart Management
+- Add products with single quantity limit
+- Remove individual items
+- Clear entire cart
+- Real-time total calculation
+- Cart persistence across page navigation
 
-## Learn More
+### 3. Checkout Process
+- Comprehensive shipping form
+- Order summary with tax and shipping calculations
+- Free shipping threshold ($50+)
+- Order storage for provider portal
 
-To learn more about Next.js, take a look at the following resources:
+### 4. Provider Portal
+- Dashboard with order statistics
+- Advanced order filtering and search
+- Pagination for large order lists
+- Real-time status updates
+- Comprehensive order details view
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Available Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
 
-## Deploy on Vercel
+## 📱 Responsive Design
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The application is fully responsive and optimized for:
+- Mobile devices (320px+)
+- Tablets (768px+)
+- Desktop computers (1024px+)
+- Large screens (1280px+)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎨 UI/UX Features
+
+- **Modern Design**: Clean, professional interface using shadcn/ui components
+- **Accessibility**: Proper ARIA labels and keyboard navigation
+- **Loading States**: Smooth transitions and loading indicators
+- **Error Handling**: User-friendly error messages and fallbacks
+- **Interactive Elements**: Hover effects, focus states, and animations
+
+## 🗄️ Data Management
+
+- **Sample Data**: Pre-populated with realistic supplement products
+- **Local Storage**: Orders persist between sessions (demo purposes)
+- **Real-time Updates**: Cart and order status updates without page refresh
+- **Data Validation**: Form validation and error handling
+
+## 🚀 Deployment
+
+The application can be deployed to any platform that supports Next.js:
+
+- **Vercel** (Recommended)
+- **Netlify**
+- **AWS Amplify**
+- **Self-hosted servers**
+
+## 🔮 Future Enhancements
+
+- User authentication and accounts
+- Payment processing integration
+- Inventory management system
+- Customer reviews and ratings
+- Advanced analytics dashboard
+- Multi-language support
+- Dark mode theme
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests if applicable
+5. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 🆘 Support
+
+For questions or support, please open an issue in the repository or contact the development team.
+
+---
+
+**Note**: This is a demonstration application built for evaluation purposes. In a production environment, you would want to implement proper backend services, database integration, authentication, and security measures.
